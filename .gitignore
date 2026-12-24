@@ -1,0 +1,15 @@
+build-*/
+__pycache__/
+.claude/
+crash.dmp
+FFBPlugin.ini
+# videos never go to GitHub; the trailer's sound goes with them
+trailer/
+trailer.wav
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+# packages are attached to the GitHub releases
+*.vpk
